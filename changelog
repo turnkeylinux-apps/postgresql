@@ -2,6 +2,7 @@ turnkey-postgresql-19.1 (1) turnkey; urgency=medium
 
   * Keep PostgreSQL available after first-boot password setup so remote
     clients can connect immediately.
+  * Correct the PostgreSQL host access configuration path in the README.
 
  -- TurnKey Linux release engineering <release@turnkeylinux.org>  Sat, 28 Nov 2026 11:18:44 +0800
 

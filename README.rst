@@ -23,7 +23,11 @@ and on top of that:
   all interfaces by default, and accept connections from all hosts. In a
   production environment, it is recommended to limit incoming
   connections to specific hosts by configuring *Host* and *User* access
-  in */etc/postgresql/9.1/main/pg\_hba.conf*.
+  in the cluster's ``pg_hba.conf``. Run ``pg_lsclusters`` to identify the
+  cluster version and name. Its default configuration is at
+  ``/etc/postgresql/<version>/<cluster>/pg_hba.conf``; for the supplied
+  PostgreSQL 17 ``main`` cluster, this is
+  ``/etc/postgresql/17/main/pg_hba.conf``. Reload PostgreSQL after changes.
 - PostgreSQL password encryption enabled by default (security).
 - The *postgres* user is trusted when connecting over local unix sockets
   (convenience).
